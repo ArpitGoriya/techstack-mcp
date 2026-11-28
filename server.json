@@ -2,9 +2,10 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ArpitGoriya/tech-stack-lookup",
   "title": "Kitforge Tech Stack Lookup",
-  "description": "Detect a website's tech stack (CMS, ecommerce, analytics, hosting) plus DNS, email and domain intel.",
-  "version": "1.0.0",
+  "description": "Detect a website's tech stack (CMS, ecommerce, analytics, hosting) plus DNS, email and domain data.",
+  "version": "1.1.0",
   "websiteUrl": "https://kitforge-techstack.pages.dev/",
+  "repository": { "url": "https://github.com/ArpitGoriya/techstack-mcp", "source": "github" },
   "remotes": [
     {
       "type": "streamable-http",
@@ -12,9 +13,10 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <API key>. Free key with 50 lookups: https://kitforge-techstack.pages.dev/",
+          "description": "Bearer <API key>. Free key with 50 lookups (no sign-up): https://kitforge-techstack.pages.dev/",
           "isRequired": true,
-          "isSecret": true
+          "isSecret": true,
+          "format": "string"
         }
       ]
     }

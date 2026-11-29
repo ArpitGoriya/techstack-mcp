@@ -5,7 +5,7 @@ CMS, ecommerce platform, frameworks, analytics, payments, hosting/CDN, plus DNS,
 registrar and domain age — from one call.
 
 - **Endpoint (Streamable HTTP):** `https://kitforge-techstack-api.kitforgelabs.workers.dev/mcp`
-- **Auth:** `Authorization: Bearer <API key>`
+- **Auth:** optional — without a key you get **3 trial lookups per day**; with a key, `Authorization: Bearer <API key>`
 - **Free key (50 lookups, no sign-up):** https://kitforge-techstack.pages.dev/
 - **Pricing:** prepaid credits that never expire — 2,000 lookups $5 · 10,000 $19 · 50,000 $79. Failed lookups are not charged.
 - **Docs, HTTP API and key dashboard:** https://kitforge-techstack.pages.dev/

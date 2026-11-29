@@ -3,9 +3,12 @@
   "name": "io.github.ArpitGoriya/tech-stack-lookup",
   "title": "Kitforge Tech Stack Lookup",
   "description": "Detect a website's tech stack (CMS, ecommerce, analytics, hosting) plus DNS, email and domain data.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://kitforge-techstack.pages.dev/",
-  "repository": { "url": "https://github.com/ArpitGoriya/techstack-mcp", "source": "github" },
+  "repository": {
+    "url": "https://github.com/ArpitGoriya/techstack-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
@@ -13,8 +16,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <API key>. Free key with 50 lookups (no sign-up): https://kitforge-techstack.pages.dev/",
-          "isRequired": true,
+          "description": "Bearer <API key>. Optional: without a key you get 3 trial lookups per day. Free key with 50 lookups (no sign-up): https://kitforge-techstack.pages.dev/",
+          "isRequired": false,
           "isSecret": true,
           "format": "string"
         }

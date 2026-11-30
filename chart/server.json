@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ArpitGoriya/chart-image",
+  "title": "Kitforge Chart API",
+  "description": "Chart images (bar, line, pie, doughnut, sparkline) as SVG with a permanent public URL for emails and chat.",
+  "version": "1.0.0",
+  "websiteUrl": "https://kitforge-charts.pages.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kitforge-chart-api.kitforgelabs.workers.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <Kitforge API key>. Optional: without a key you get 10 trial charts per day. Free key with 50 credits (no sign-up): https://kitforge-techstack.pages.dev/",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ArpitGoriya/techstack-mcp",
+    "source": "github",
+    "subfolder": "chart"
+  }
+}

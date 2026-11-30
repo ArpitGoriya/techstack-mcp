@@ -32,3 +32,17 @@ Detection uses the open-source webappanalyzer fingerprints (GPL-3.0).
 
 This repo holds the [MCP Registry](https://registry.modelcontextprotocol.io) listing (`server.json`) and the GitHub
 Action that publishes it. Built and operated with AI assistance.
+
+---
+
+# Kitforge Chart API — MCP server (`chart/`)
+
+Turn numbers into a clean chart image (bar, line, pie, doughnut, sparkline) with a permanent public URL you can put in an
+email, Slack/Discord message, PDF or README — from any AI agent.
+
+- **Endpoint (Streamable HTTP):** `https://kitforge-chart-api.kitforgelabs.workers.dev/mcp` · tools `make_chart`, `check_credits`
+- **Auth:** optional — **10 trial charts per day** without a key; with a key, `Authorization: Bearer <key>` (the same Kitforge key and credits as the Tech Stack API)
+- **Docs + free in-browser playground:** https://kitforge-charts.pages.dev/
+- **Pricing:** 2,000 charts $5 · 10,000 $19 · 50,000 $79 (one-time, never expire). The same chart again is free.
+
+Listing: [`chart/server.json`](chart/server.json), published by `.github/workflows/publish-chart.yml`.
